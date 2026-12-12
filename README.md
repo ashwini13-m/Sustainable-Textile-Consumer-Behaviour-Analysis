@@ -27,3 +27,11 @@ An interactive Power BI dashboard analysing consumer behaviour towards sustainab
    - Kruskal-Wallis Test
    - Sentiment Analysis
    - Random Forest Classifer
+## Power BI Dashboard
+   An interactive Power BI dashboard was developed to visualise consumer behaviour towards sustainable textiles.
+### Key Performance Indicators (KPIs)
+Total Respondents: 250
+Awareness: 71.2%
+Purchase Percentage: 62.0%
+Future Purchase Intention: 40.4%
+Switching Intention: 43.6%
