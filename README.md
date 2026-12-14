@@ -29,9 +29,32 @@ An interactive Power BI dashboard analysing consumer behaviour towards sustainab
    - Random Forest Classifer
 ## Power BI Dashboard
    An interactive Power BI dashboard was developed to visualise consumer behaviour towards sustainable textiles.
+## Dashboard Preview
+   ![Sustainable Textile Dashboard](dashboard.png)
 ### Key Performance Indicators (KPIs)
-Total Respondents: 250
-Awareness: 71.2%
-Purchase Percentage: 62.0%
-Future Purchase Intention: 40.4%
-Switching Intention: 43.6%
+   - Total Respondents: 250
+   - Awareness: 71.2%
+   - Purchase Percentage: 62.0%
+   - Future Purchase Intention: 40.4%
+   - Switching Intention: 43.6%
+## Key Findings
+   - 71.2% of respondents were aware of sustainable textiles.
+   - 65.6% expressed willingness to pay extra for sustainable textiles.
+   - 164 respondents considered sustainability very important or extremely important in future purchases.
+   - 42% found sustainable textiles somewhat difficult to access, while 32% found them very difficult to access.
+   - 161 respondents acknowledged social media as a source of sustainability awareness.
+   - 53.3% of responses reflected positive sentiment towards sustainable textiles.
+   - Trust in social media and sustainability information played an important role in consumer purchasing intentions.
+   - High quality, durability, environmental benefits, and health advantages were identified as the major factors motivating consumers to purchase sustainable textiles.
+   - Limited availability, high prices, and lack of awareness were identified as major purchasing barriers.
+## Business Insights
+### Based on the analysis, the following recommendations were identified:
+   - Improve consumer awareness through social media campaigns.
+   - Increase the availability of sustainable textile products.
+   - Provide transparent and reliable sustainability information.
+   - Address price-related barriers through affordable product options.
+   - Build consumer trust through credible sustainability certifications.
+   - Encourage consumers to adopt environmentally responsible purchasing habits.
+## Author
+   Ashwini N
+   MSc Statistics
